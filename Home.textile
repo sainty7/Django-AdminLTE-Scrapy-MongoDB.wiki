@@ -1,0 +1,2 @@
+Welcome to the Django-AdminLTE wiki!
+!http://community.wikia.com/wiki/File:Screenshot_from_2015-12-28_12_25_55.png!
