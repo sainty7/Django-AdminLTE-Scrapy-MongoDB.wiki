@@ -1,2 +1,5 @@
 Welcome to the Django-AdminLTE wiki!
-!http://community.wikia.com/wiki/File:Screenshot_from_2015-12-28_12_25_55.png!
+So at first pls come with me to see how to play it!
+This web provide several functions,like control your own file.Or Maybe ,you`re an admin to a container,you may have right to take over all the files which committed by other users in this container.
+ 
+!http://vignette2.wikia.nocookie.net/central/images/d/d7/Screenshot_from_2015-12-28_12_25_55.png/revision/latest?cb=20151229075417!
