@@ -26,6 +26,17 @@ You will see it online in this web.We donot need U-disk anymore.
 !https://upload.wikimedia.org/wikipedia/commons/c/c9/Screenshot_from_2015-12-28_12_03_16.png!
 
 !https://upload.wikimedia.org/wikipedia/commons/6/69/Screenshot_from_2015-12-28_12_03_20.png!
+
+Now if you'r admin user in this container,you can view all files here.
+!https://upload.wikimedia.org/wikipedia/commons/4/41/Screenshot_from_2015-12-28_12_06_16.png!
+
+Lets see the database here!
+!https://upload.wikimedia.org/wikipedia/commons/4/4f/Screenshot_from_2015-12-28_12_04_20.png!
+
+And containerid==1 that means you'r the admin user here!
+!https://upload.wikimedia.org/wikipedia/commons/6/6b/Screenshot_from_2015-12-28_12_05_02.png!
+
+
 Also you can find all the latest infomation on jobs.All the infomation collected by scrapy.
 !https://upload.wikimedia.org/wikipedia/commons/8/8e/1asdasdas.png!
 
