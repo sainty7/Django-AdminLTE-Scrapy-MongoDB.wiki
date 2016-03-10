@@ -27,8 +27,11 @@ You will see it online in this web.We donot need U-disk anymore.
 
 !https://upload.wikimedia.org/wikipedia/commons/6/69/Screenshot_from_2015-12-28_12_03_20.png!
 Also you can find all the latest infomation on jobs.All the infomation collected by scrapy.
+!https://upload.wikimedia.org/wikipedia/commons/8/8e/1asdasdas.png!
 
 
+Here is the MongoDB database!
+!https://upload.wikimedia.org/wikipedia/commons/b/b7/Screenshot_from_2015-12-28_12_25_23.png!
 
 
 
